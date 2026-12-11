@@ -3,7 +3,7 @@
     "titre": "ECOCERT",
     "image": "assets/img/projet_bts-sio_ecocert.png",
     "description": "Amélioration et maintenance de l'infrastructure d'ECOCERT : serveurs Proxmox, réseaux Cisco, pare-feu Stormshield. Administration Active Directory, Debian, Ansible et hébergement web (Apache, GlassFish) avec documentation as code (GitOps).",
-    "lien": "https://github.com/firetoak/ecocert-docs",
+    "lien": "https://ecocert.bts.loutik.fr",
     "tags": [
         "Gérer le patrimoine informatique",
         "Répondre aux incidents et aux demandes d'assistance et d'évolution",
@@ -17,7 +17,7 @@
         "titre": "CUB",
         "image": "assets/img/projet_bts-sio_cub.png",
         "description": "Conception de l'architecture réseau de l'agence CUB à Dortmund : segmentation (VLAN, DMZ), déploiement de pare-feux UTM Stormshield, hébergement des services sur Proxmox, gestion des tickets et inventaire via GLPI, automatisation avec PowerShell et Ansible.",
-        "lien": "https://github.com/firetoak/cub-docs",
+        "lien": "https://cub.bts.loutik.fr",
         "tags": [
             "Gérer le patrimoine informatique",
             "Mettre à disposition des utilisateurs un service informatique",
@@ -28,10 +28,22 @@
         "categorie": "bts"
     },
     {
+        "titre": "Support utilisateur",
+        "image": "assets/img/projet_bts-sio_support-utilisateur.png",
+        "description": "Documentation technique et mise en œuvre d'un environnement de support utilisateur : gestion de parc et des tickets avec GLPI, déploiement d'agents par GPO, sauvegardes et restaurations, RAID Linux et études Cloud, PCA/PRA.",
+        "lien": "https://support-utilisateur.bts.loutik.fr/",
+        "tags": [
+            "Gérer le patrimoine informatique",
+            "Répondre aux incidents et aux demandes d'assistance et d'évolution",
+            "Mettre à disposition des utilisateurs un service informatique"
+        ],
+        "categorie": "bts"
+    },
+    {
         "titre": "Millenuits",
         "image": "assets/img/projet_bts-sio_millenuits.png",
         "description": "Refonte complète de l'infrastructure informatique de Millenuits : segmentation réseau (VLAN), déploiement automatisé, centralisation des services (AD/DHCP) et mise en place d'une DMZ Docker pour les développeurs.",
-        "lien": "https://github.com/firetoak/millenuits-docs",
+        "lien": "https://millenuits.bts.loutik.fr",
         "tags": ["Gérer le patrimoine informatique", "Répondre aux incidents et aux demandes d'assistance et d'évolution", "Concevoir une solution d'infrastructure réseau", "Installer, tester et déployer une solution d'infrastructure réseau", "Assurer la cybersécurité d'une infrastructure réseau, d'un système, d'un service"],
         "categorie": "bts"
     },
@@ -39,7 +51,7 @@
         "titre": "IMDEO",
         "image": "assets/img/projet_bts-sio_imdeo.png",
         "description": "Conception et déploiement d'une infrastructure réseau complète pour IMDEO (Groupe Hervé) : routage inter-VLAN, services réseaux, administration de serveurs Debian et durcissement de la sécurité système.",
-        "lien": "https://github.com/firetoak/imdeo-docs",
+        "lien": "https://imdeo.bts.loutik.fr",
         "tags": ["Concevoir une solution d'infrastructure réseau", "Installer, tester et déployer une solution d'infrastructure réseau", "Exploiter, dépanner et superviser une solution d'infrastructure réseau", "Assurer la cybersécurité d'une infrastructure réseau, d'un système, d'un service"],
         "categorie": "bts"
     },
