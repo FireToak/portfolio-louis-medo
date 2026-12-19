@@ -2,7 +2,7 @@
     {
     "titre": "ECOCERT",
     "image": "assets/img/projet_bts-sio_ecocert.png",
-    "description": "Amélioration et maintenance de l'infrastructure d'ECOCERT : serveurs Proxmox, réseaux Cisco, pare-feu Stormshield. Administration Active Directory, Debian, Ansible et hébergement web (Apache, GlassFish) avec documentation as code (GitOps).",
+    "description": "Amélioration et maintenance de l'infrastructure d'ECOCERT : serveurs Proxmox, réseaux Cisco, pare-feu Stormshield. Administration Active Directory, Debian, Ansible et hébergement web (Apache) avec documentation as code (GitOps).",
     "lien": "https://ecocert.bts.loutik.fr",
     "tags": [
         "Gérer le patrimoine informatique",
@@ -53,6 +53,19 @@
         "description": "Conception et déploiement d'une infrastructure réseau complète pour IMDEO (Groupe Hervé) : routage inter-VLAN, services réseaux, administration de serveurs Debian et durcissement de la sécurité système.",
         "lien": "https://imdeo.bts.loutik.fr",
         "tags": ["Concevoir une solution d'infrastructure réseau", "Installer, tester et déployer une solution d'infrastructure réseau", "Exploiter, dépanner et superviser une solution d'infrastructure réseau", "Assurer la cybersécurité d'une infrastructure réseau, d'un système, d'un service"],
+        "categorie": "bts"
+    },
+    {
+        "titre": "ForgeFolio",
+        "image": "assets/img/projet_bts-sio_forgefolio.png",
+        "description": "Déploiement d'une infrastructure d'hébergement web automatisée (VPS, VirtualHosts Apache2, Ansible, GitHub Actions) respectant les standards d'ingénierie (IaC, ADR, framework Diátaxis), intégrant un Plan de Reprise d'Activité (PRA) et l'accompagnement des étudiants via des runbooks dédiés.",
+        "lien": "https://forgefolio.bts.loutik.fr",
+        "tags": [
+            "Déployer un service",
+            "Accompagner les utilisateurs dans la mise en place d'un service",
+            "Vérifier les conditions de la continuité d'un service informatique",
+            "Exploiter des référentiels, normes et standards adoptés par le prestataire informatique"
+        ],
         "categorie": "bts"
     },
     {
