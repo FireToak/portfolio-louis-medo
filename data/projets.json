@@ -56,11 +56,11 @@
         "categorie": "bts"
     },
     {
-        "titre": "Infrastructure homelab Loutik",
-        "image": "assets/img/projet_homelab-loutik.webp",
-        "description": "Déploiement d'une infrastructure complète type entreprise : clusters Proxmox et Kubernetes, GitOps (ArgoCD), IaC (Ansible), supervision (Prometheus/Grafana).",
+        "titre": "Loutik",
+        "image": "assets/img/projet_loutik.png",
+        "description": "Conception et exploitation d'un homelab hybride Cloud/on-premise proposant un hébergement PaaS souverain pour les projets open-source.",
         "lien": "https://docs.loutik.fr/homelab/presentation-homelab/",
-        "tags": ["DevOps", "Kubernetes", "Ansible", "Proxmox", "Sécurité", "GitOps", "Réseau"],
+        "tags": ["DevOps", "Kubernetes", "Ansible", "Proxmox", "OPNsense"],
         "categorie": "personnel"
     },
     {
