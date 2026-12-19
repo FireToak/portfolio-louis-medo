@@ -1,4 +1,4 @@
-FROM php:8.5.13-apache
+FROM php:8.6.1-apache
 
 # Variables d'environnement
 ARG APP_VERSION=v0.0.0
