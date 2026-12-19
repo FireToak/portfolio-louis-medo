@@ -286,7 +286,7 @@ include __DIR__ . '/../includes/header.php';
             <?php
             function renderProjectCard($projet) {
                 $isBtsProject = strtolower(trim($projet['categorie'] ?? 'personnel')) === 'bts';
-                $imageFit = $isBtsProject ? 'object-cover md:object-contain' : 'object-cover';
+                $imageFit = 'object-cover md:object-contain';
                 $tags = $projet['tags'] ?? [];
                 ?>
                 <div class="<?= CSS_CARD ?> flex flex-col h-full">
